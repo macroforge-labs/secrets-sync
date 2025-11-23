@@ -10,7 +10,7 @@ public class PolicyengineClient {
 
     public String fetchPolicyengine(String id) {
         return client.get()
-                .uri("/policyengine/" + id)
+                .uri("/v2/policyengine/" + id)
                 .retrieve()
                 .bodyToMono(String.class)
                 .block();
