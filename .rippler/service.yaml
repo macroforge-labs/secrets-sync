@@ -1,0 +1,5 @@
+service: secrets-sync
+organization: macroforge-labs
+version: 1.0.0
+dependencies:
+  - policy-engine
